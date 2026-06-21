@@ -6,7 +6,7 @@
   "licenses": "MIT",
   "repository": {
     "type": "git",
-    "url": "git://github.com/trainiac/express-jsonschema.git"
+    "url": "git+https://github.com/trainiac/express-jsonschema.git"
   },
   "keywords": [
     "express",
